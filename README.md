@@ -1,31 +1,53 @@
 <div align="center">
 
-# Hi, I'm Dai Yuxuan
+<h1>Evan Dai</h1>
 
-**Indie Full-Stack & AI Tool Builder · Shenzhen**
+<p>
+  <strong>Independent Engineer &amp; AI Toolmaker</strong> · Shenzhen
+</p>
 
-Building local-first Agent Skills, MCP servers, and practical e-commerce tools.
+<p>
+  Designing local-first Agent Skills, MCP servers, and automated visual pipelines for modern commerce.
+</p>
 
-[X (@blockCloth1)](https://x.com/blockCloth1) · [GitHub](https://github.com/blockCloth) · [Email](mailto:blockclothsword@gmail.com)
+<p>
+  <a href="https://x.com/blockCloth1">X (@blockCloth1)</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/blockCloth">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:blockclothsword@gmail.com">Email</a>
+</p>
 
 </div>
 
----
+<br />
 
-### Featured Project
+### Selected Work
 
-| Project | Highlights | Stack |
-|---|---|---|
-| [**amazon-listing-kit**](https://github.com/blockCloth/amazon-listing-kit) | Local Agent Skill & MCP server for Amazon main-image compliance (RGB 255 / 85% fill), auto-fix, ONNX cutout & programmatic listing sets — zero API key. | Python · FastMCP · Pillow · ONNX |
+<table>
+  <tr>
+    <td width="28%">
+      <a href="https://github.com/blockCloth/amazon-listing-kit"><strong>amazon-listing-kit</strong></a><br />
+      <sub>Agent Skill · MCP Server</sub>
+    </td>
+    <td>
+      Local-first visual compliance and rendering toolkit for Amazon listings — verifies RGB 255 white backgrounds &amp; 85% frame fill, auto-repairs main images, runs local ONNX cutouts, and renders programmatic listing sets without external LLM API keys.
+    </td>
+  </tr>
+</table>
 
-### Focus Areas
+<br />
 
-- **AI Agents & Tooling** — Agent Skills, MCP servers (FastMCP), local vision / ONNX pipelines
-- **Commerce Automation** — Product visual workflows, marketplace compliance tooling
-- **Full-Stack Engineering** — Python, TypeScript, Vue, Java, Docker
+### Craft &amp; Stack
 
----
+| Domain | Focus |
+|---|---|
+| **Agent Systems** | Agent Skills, Model Context Protocol (`FastMCP`), deterministic local toolchains |
+| **Visual Pipelines** | ONNX inference, programmatic image rendering, marketplace compliance automation |
+| **Engineering** | Python, TypeScript, Vue, Java, Docker |
+
+<br />
 
 <div align="center">
-  <sub>Shipping small, sharp tools. Open to open-source collaborations & indie product ideas.</sub>
+  <sub>Focused on small, sharp, self-contained software.</sub>
 </div>
